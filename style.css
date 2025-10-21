@@ -1,0 +1,23 @@
+/* Headings */
+h1, h2 { 
+  color: blueviolet; 
+}
+
+/* “Do these things today!” inside .box only */
+.box > .done { 
+  color: firebrick; 
+}
+
+ul > p.done {
+  font-size: 0.5rem;
+}
+
+/* “Wash Clothes” (first <li> in .list) */
+.list li:first-child { 
+  color: blue; 
+}
+
+/* “Read” and “Maths Questions” (other <li> in .list with .done class) */
+.list .done { 
+  color: seagreen; 
+}
